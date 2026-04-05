@@ -1,2 +1,1 @@
-# dj-repo
-Some description
+Readme content
